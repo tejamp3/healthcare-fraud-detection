@@ -1,10 +1,17 @@
 # 🏥 Healthcare Claims Fraud Detection
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)](https://frauddetectionbyteja.streamlit.app/)
+
 An end-to-end Machine Learning system to detect fraudulent healthcare providers using XGBoost and SHAP explainability — deployed as an interactive web app.
 
 ---
 
-## 🎯 Business Problem
+## 🚀 Live Demo
+👉 **[https://frauddetectionbyteja.streamlit.app/](https://frauddetectionbyteja.streamlit.app/)**
+
+> Open the app · adjust the sliders · hit Analyze Provider · see instant fraud prediction with SHAP explanation.
+
+---
 
 Healthcare fraud costs the industry **billions annually**. This system helps insurers and healthcare platforms like Onsurity automatically flag suspicious providers before claims are processed.
 
